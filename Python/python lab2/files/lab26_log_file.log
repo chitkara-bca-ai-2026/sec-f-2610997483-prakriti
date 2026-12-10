@@ -1,0 +1,57 @@
+============================================================
+LOG FILE : lab26_log_file.log
+SCRIPT   : solution.py
+RUN TIME : 2026-12-08 11:50:01
+STATUS   : COMPLETED
+INPUTS   : 7 scripted entries
+============================================================
+
+==================================================
+            IMAGE DATA PROCESSING
+==================================================
+4x4 pixel grid:
+[[ 10  20  30  40]
+ [ 50  60  70  80]
+ [ 90 100 110 120]
+ [130 140 150 160]]
+Shape  : (4, 4)
+ndim   : 2
+--------------------------------------------------
+Top-left pixel     [0, 0]   : 10
+Bottom-right pixel [-1, -1] : 160
+Enter row index (0-3): 5
+[ERROR] Value out of bounds. Enter a number between 0 and 3.
+Enter row index (0-3): 1
+Enter column index (0-3): 2
+Pixel value at [1, 2] : 70
+Enter column index to extract (0-3): abc
+[ERROR] Please enter a whole number between 0 and 3.
+Enter column index to extract (0-3): 3
+Entire column 3 : [ 40  80 120 160]
+--------------------------------------------------
+Cropped 2x2 patch (top-left):
+[[10 20]
+ [50 60]]
+Enter brightness value to add (0-100): 150
+[ERROR] Value out of bounds. Enter a number between 0 and 100.
+Enter brightness value to add (0-100): 20
+Brightened crop:
+[[30 40]
+ [70 80]]
+Original grid after brightening the crop (unchanged):
+[[ 10  20  30  40]
+ [ 50  60  70  80]
+ [ 90 100 110 120]
+ [130 140 150 160]]
+--------------------------------------------------
+Reshaped to 2x8:
+[[ 10  20  30  40  50  60  70  80]
+ [ 90 100 110 120 130 140 150 160]]
+Transpose of the 4x4 grid (.T):
+[[ 10  50  90 130]
+ [ 20  60 100 140]
+ [ 30  70 110 150]
+ [ 40  80 120 160]]
+Flattened 1D array: [ 10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160]
+Flattened shape   : (16,)
+==================================================
